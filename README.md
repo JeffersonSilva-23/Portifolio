@@ -1,228 +1,174 @@
-# Portfólio Web — Jefferson Honório
-
-> Portfólio pessoal desenvolvido como primeiro projeto prático de desenvolvimento web, aplicando HTML5 semântico, CSS Grid, Flexbox e responsividade.
-
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
-[![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com)
-[![GitHub Pages](https://img.shields.io/badge/Deploy-GitHub%20Pages-222?style=flat-square&logo=github)](https://pages.github.com)
-[![Status](https://img.shields.io/badge/status-conclu%C3%ADdo-success?style=flat-square)](#)
-
----
-
-## Sumário
-
-- [Sobre o Projeto](#sobre-o-projeto)
-- [Demonstração](#demonstração)
-- [Técnicas e Estruturas Utilizadas](#técnicas-e-estruturas-utilizadas)
-- [Tecnologias](#tecnologias)
-- [Estrutura de Arquivos](#estrutura-de-arquivos)
-- [Como Executar o Projeto](#como-executar-o-projeto)
-- [Próximos Passos](#próximos-passos)
-- [Autor](#autor)
-- [Licença](#licença)
-
----
-
-## Sobre o Projeto
-
-Este repositório reúne o código do meu primeiro portfólio web, criado com o objetivo de colocar em prática os fundamentos do desenvolvimento front-end. O projeto foi estruturado para servir como base de estudos e, ao mesmo tempo, apresentar de forma organizada minha trajetória, projetos e habilidades técnicas.
-
-A proposta foi construir uma página única (single page), leve e responsiva, sem dependência de frameworks, priorizando:
-
-- **Semântica correta** do HTML5 para acessibilidade e SEO.
-- **CSS puro** com Grid Layout e Flexbox para um layout moderno.
-- **Responsividade mobile-first** para leitura confortável em qualquer dispositivo.
-- **Versionamento com Git** e publicação contínua via GitHub Pages.
-
----
-
-## Demonstração
-
-🔗 **Acesse online:** [https://jeffersonsilva-23.github.io](https://jeffersonsilva-23.github.io)
-
-> Substitua o link acima pela URL real do deploy, caso já esteja publicado no GitHub Pages.
-
----
-
-## Técnicas e Estruturas Utilizadas
-
-### HTML5 Semântico
-
-Uso das tags estruturais corretas para organizar o conteúdo de forma compreensível tanto para navegadores quanto para leitores de tela e mecanismos de busca:
-
-```html
-<header>  <!-- Cabeçalho com logotipo e navegação -->
-<nav>     <!-- Menu principal -->
-<main>    <!-- Conteúdo principal -->
-<section> <!-- Blocos temáticos: sobre, projetos, habilidades, formação -->
-<footer>  <!-- Rodapé com contato e direitos autorais -->
-```
-
-### CSS Grid Layout
-
-O layout principal é estruturado com `grid-template-areas`, mapeando visualmente a posição de cada bloco da página:
-
-```css
-.container {
-  display: grid;
-  grid-template-areas:
-    "header"
-    "hero"
-    "sobre"
-    "projetos"
-    "habilidades"
-    "formacao"
-    "footer";
-  gap: 2rem;
-}
-```
-
-### Flexbox
-
-Aplicado em listas dinâmicas (`.habilidades-devs`, `.timeline-cursos`) para permitir alinhamento flexível e quebra automática de linha:
-
-```css
-.habilidades-devs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-}
-```
-
-### Media Queries
-
-Responsividade implementada com breakpoint em `768px`, reorganizando o Grid para uma coluna única em dispositivos móveis:
-
-```css
-@media (max-width: 768px) {
-  .container {
-    grid-template-areas:
-      "header"
-      "hero"
-      "sobre"
-      /* ... */
-      "footer";
-    grid-template-columns: 1fr;
-  }
-}
-```
-
-### Versionamento com Git
-
-Histórico de commits organizado com mensagens descritivas e publicação via GitHub Pages.
-
----
-
-## Tecnologias
-
-| Tecnologia | Propósito |
-|------------|-----------|
-| **HTML5** | Estruturação semântica do conteúdo |
-| **CSS3** | Estilização, layout (Grid + Flexbox) e responsividade |
-| **Git** | Controle de versão local |
-| **GitHub** | Hospedagem do repositório e deploy via Pages |
-| **VS Code** | Editor de código |
-
----
-
-## Estrutura de Arquivos
-
-```
-portfolio/
-├── index.html          # Página principal
-├── css/
-│   └── style.css       # Folha de estilos
-├── assets/
-│   └── foto.jpg        # Foto de perfil
-└── README.md           # Este arquivo
-```
-
----
-
-## Como Executar o Projeto
-
-### Pré-requisitos
-
-Nenhuma instalação é necessária além de um navegador web moderno. Para clonar o repositório, é preciso ter o **Git** instalado.
-
-### Passo a passo
-
-1. Clone o repositório:
-
-   ```bash
-   git clone https://github.com/JeffersonSilva-23/portfolio.git
-   ```
-
-2. Acesse a pasta do projeto:
-
-   ```bash
-   cd portfolio
-   ```
-
-3. Abra o arquivo `index.html` diretamente no navegador.
-
-   - **Opção A:** clique duas vezes no arquivo.
-   - **Opção B:** use a extensão **Live Server** no VS Code para recarregamento automático.
-
----
-
-## Próximos Passos
-
-Melhorias planejadas para as próximas versões:
-
-- [ ] Migrar para variáveis CSS (design tokens) para facilitar manutenção de tema
-- [ ] Adicionar modo claro/escuro com `prefers-color-scheme`
-- [ ] Implementar acessibilidade completa (WCAG 2.2 AA)
-- [ ] Incluir animações de entrada com `IntersectionObserver`
-- [ ] Adicionar formulário de contato funcional
-- [ ] Otimizar imagens (formato WebP + `loading="lazy"`)
-- [ ] Publicar com domínio próprio
-
----
-
-## Autor
-
-**Jefferson Honório da Silva**
-
-Desenvolvedor full stack em formação — Técnico em Desenvolvimento de Sistemas (SENAI Maracanã).
-
-[![GitHub](https://img.shields.io/badge/GitHub-JeffersonSilva--23-181717?style=flat-square&logo=github)](https://github.com/JeffersonSilva-23)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-jefferson--honorio--dev-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/jefferson-honorio-dev/)
-[![E-mail](https://img.shields.io/badge/E--mail-honoriojefferson45%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:honoriojefferson45@gmail.com)
-
----
-
-## Licença
-
-Este projeto está sob a licença **MIT**. Consulte o arquivo [LICENSE](LICENSE) para mais detalhes.
-
-```
-MIT License
-
-Copyright (c) 2026 Jefferson Honório da Silva
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
-
----
-
-<p align="center">
-  Feito com dedicação por <a href="https://github.com/JeffersonSilva-23">Jefferson Honório</a>
+-----
+
+## <i> :wave: <b>Olá</b>, eu sou Jefferson Honório da Silva
+
+<div align="center">
+<table>
+<tr>
+ <td align="center" colspan="5"></td>
+</tr>
+<tr>
+<td><a href="https://github.com/JeffersonSilva-23" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" width="50px" height="50px"/></a>
+</td>
+<td><a href="https://www.linkedin.com/in/jefferson-honorio-dev/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" width="50px" height="50px"/></a>
+</td>
+<td><a href="mailto:honoriojefferson45@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" width="50px" height="50px"/></a>
+</td>
+</tr>
+<tr>
+ <td align="center" colspan="5"></td>
+</tr>
+</table>
+</div>
+
+-----
+
+<!-- Troque pelo gif que preferir. Ex.: https://github.com/JeffersonSilva-23/JeffersonSilva-23/blob/main/Img/soulgem.gif -->
+<img height="20" alt="GIF" src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif"/> Sobre Mim:
+
+<div align="justify">
+Olá, sou o <code>Jefferson</code>, estudante de Técnico em Desenvolvimento de Sistemas na <a href="https://www.firjan.com.br/senai/" target="_blank">Firjan SENAI</a>, com foco em <b>desenvolvimento full stack</b> — back-end em <b>Java/Spring Boot</b> e front-end web e mobile em <b>React/React Native</b>. Aplico os conhecimentos em projetos reais, como um <b>sistema de gestão para igrejas</b> (React Native + Spring Boot + MySQL) e um <b>aplicativo colaborativo de achados e perdidos</b> (React Native + Firebase).
+<br/><br/>
+Tenho experiência prática com modelagem de sistemas (<b>UML/DER</b>), testes automatizados (<b>JUnit</b>) e versionamento colaborativo em equipe (<b>Git/GitHub</b>), e venho me aprofundando em metodologias ágeis (<b>Scrum</b>) para organização de projetos.
+</div>
+
+-----
+
+<div>
+
+<img height="20" alt="GIF" src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif"/> Interesses Pessoais:
+
+<table>
+<tr>
+ <td align="center" colspan="2"></td>
+</tr>
+<tr>
+<td>
+<div align="justify">
+<p>
+- :mortar_board: Na <a href="https://www.firjan.com.br/senai/" target="_blank">Firjan SENAI</a>, sou <code>estudante</code> do curso Técnico em Desenvolvimento de Sistemas<br />
+- :briefcase: Desenvolvo projetos reais de <code>full stack</code>, como um sistema de gestão de igreja e um app de achados e perdidos :man_teacher:<br />
+- :trophy: Aprofundando conhecimentos em <code>metodologias ágeis (Scrum)</code> e boas práticas de versionamento<br />
+- :basketball: Meus hobbies são programar, acompanhar tecnologia e jogar futebol :soccer:<br />
+- :page_facing_up: Veja meu <a href="https://github.com/JeffersonSilva-23" target="_blank">GitHub</a> e meu <a href="https://www.linkedin.com/in/jefferson-honorio-dev/" target="_blank">LinkedIn</a> para mais informações.
 </p>
+</div>
+</td>
+<td>
+<div>
+<!-- Coloque um gif de dev aqui. Sugestão: subir em Img/dev.gif no seu repo -->
+<img alt="GIF" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="340px" height="220px"/>
+</div>
+</td>
+</tr>
+<tr>
+ <td align="center" colspan="2"></td>
+</tr>
+</table>
+
+</div>
+
+-----
+
+<div>
+
+<img height="20" alt="GIF" src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif"/>&nbsp;Linguagens e ferramentas:
+
+<code><a href="https://www.java.com/pt-BR/" target="_blank"><img width="32" height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"/></a></code>
+&nbsp;
+<code><a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript" target="_blank"><img width="32" height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"/></a></code>
+&nbsp;
+<code><a href="https://spring.io/projects/spring-boot" target="_blank"><img width="32" height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg"/></a></code>
+&nbsp;
+<code><a href="https://maven.apache.org/" target="_blank"><img width="32" height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg"/></a></code>
+&nbsp;
+<code><a href="https://reactjs.org/" target="_blank"><img width="32" height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"/></a></code>
+&nbsp;
+<code><a href="https://reactnative.dev/" target="_blank"><img width="32" height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"/></a></code>
+&nbsp;
+<code><a href="https://getbootstrap.com/" target="_blank"><img width="32" height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg"/></a></code>
+&nbsp;
+<code><a href="https://www.w3schools.com/html/" target="_blank"><img width="32" height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"/></a></code>
+&nbsp;
+<code><a href="https://www.w3schools.com/css/" target="_blank"><img width="32" height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"/></a></code>
+&nbsp;
+<code><a href="https://www.mysql.com/" target="_blank"><img width="32" height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"/></a></code>
+&nbsp;
+<code><a href="https://www.mongodb.com/" target="_blank"><img width="32" height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg"/></a></code>
+&nbsp;
+<code><a href="https://firebase.google.com/" target="_blank"><img width="32" height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg"/></a></code>
+&nbsp;
+<code><a href="https://git-scm.com/" target="_blank"><img width="32" height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"/></a></code>
+&nbsp;
+<code><a href="https://github.com/JeffersonSilva-23" target="_blank"><img width="32" height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"/></a></code>
+&nbsp;
+<code><a href="https://www.postman.com/" target="_blank"><img width="32" height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg"/></a></code>
+&nbsp;
+<code><a href="https://swagger.io/" target="_blank"><img width="32" height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg"/></a></code>
+&nbsp;
+<code><a href="https://junit.org/" target="_blank"><img width="32" height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"/></a></code>
+&nbsp;
+<code><a href="https://code.visualstudio.com/" target="_blank"><img width="32" height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"/></a></code>
+&nbsp;
+<code><a href="https://www.jetbrains.com/idea/" target="_blank"><img width="32" height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg"/></a></code>
+&nbsp;
+</div>
+
+-----
+
+<div>
+
+<img height="20" alt="GIF" src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif"/>&nbsp;Projetos em destaque:
+
+<table>
+<tr>
+<td>
+
+**🏛️ Sistema de Gestão de Igreja**
+Gestão de membros, financeiro, células e escalas.
+`React Native` `Spring Boot` `MySQL`
+
+</td>
+<td>
+
+**🔎 Achados e Perdidos**
+App colaborativo para escola/faculdade, com cadastro de itens, busca e status de devolução.
+`React Native` `Firebase`
+
+</td>
+</tr>
+</table>
+
+</div>
+
+-----
+
+<div>
+ <img height="20" alt="GIF" src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif"/>&nbsp;GitHub Stats:
+
+<div align="center">
+<img alt="GitHub Stats" width="200px" src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=JeffersonSilva-23&theme=github_dark"/>
+
+  <img alt="GitHub Details" width="420px" src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JeffersonSilva-23&theme=github_dark"/>
+</div>
+
+<div align="center">
+
+ <img width="200px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JeffersonSilva-23&show_icons=true&theme=shadow_green"/>
+ <img width="420px" src="https://github-readme-streak-stats.herokuapp.com?user=JeffersonSilva-23&theme=github_dark"/>
+</div>
+</div>
+
+-----
+
+<div align="center">
+
+### 📫 Contato
+
+<a href="mailto:honoriojefferson45@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="https://www.linkedin.com/in/jefferson-honorio-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="https://github.com/JeffersonSilva-23"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+
+</div>
+
+<!-- Footer: opcional. Suba uma barra em Img/barraPreta.svg no seu repo e referencie aqui -->
